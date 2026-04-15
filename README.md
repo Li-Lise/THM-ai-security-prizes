@@ -56,7 +56,7 @@
 
 |--------|-------|-------|--------|-----|
 
-| 1 | AI Fundamentals | 5 | 🔄 En cours | - |
+| 1 | AI Fundamentals | 5 | 🔄 En cours | 12%- |
 
 | 2 | AI/ML Security Threats | - | ⏳ À faire | - |
 
