@@ -82,7 +82,7 @@
 
 | 1 | AI Security Path Ticketing Event | ✅ | 14/04/2026 22h37 | 14/04/2026 | Introduction au parcours, contexte du lancement de l'événement Try AI |
 
-| 2 | — | ⏳ | - | - | - |
+| 2 | — | ⏳ | 15/04/2026- | - | - |
 
 | 3 | — | ⏳ | - | - | - |
 
